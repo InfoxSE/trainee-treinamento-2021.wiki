@@ -1,1 +1,11 @@
-Welcome to the trainee-treinamento wiki!
+## Dia 1 ##
+
+1. Descompactar o arquivo zip [module-postgresql.zip](artefatos/module-postgresql.zip)  na pasta **modules** de seu jboss, ou wildfly
+
+1. Após isso adicionar o no standalone.xml do seu Jboss, ou wildfly o seguinte trecho dentro da tag drivers:
+```xml
+<driver name="postgres" module="org.postgresql">
+    <xa-datasource-class>org.postgresql.xa.PGXADataSource</xa-datasource-class>
+</driver>
+```
+Segue arquivo [standalone.xml](artefatos/standalone.xml) conforme configurado na apresentação
