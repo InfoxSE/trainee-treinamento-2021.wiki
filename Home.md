@@ -1,4 +1,8 @@
+{toc}
+
 ## Dia 1 ##
+
+1. Vídeo no youtube [link](https://youtu.be/JFMezaGTfKc)
 
 1. Descompactar o arquivo zip [module-postgresql.zip](artefatos/module-postgresql.zip)  na pasta **modules** de seu jboss, ou wildfly
 
