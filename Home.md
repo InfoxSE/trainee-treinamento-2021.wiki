@@ -1,5 +1,3 @@
-{toc}
-
 ## Dia 1 ##
 
 1. Vídeo no youtube [link](https://youtu.be/JFMezaGTfKc)
