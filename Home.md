@@ -1,6 +1,6 @@
 ## Dia 1 ##
 
-1. Vídeo no youtube [link](https://youtu.be/JFMezaGTfKc)
+Vídeo no youtube [link](https://youtu.be/JFMezaGTfKc)
 
 1. Descompactar o arquivo zip [module-postgresql.zip](artefatos/module-postgresql.zip)  na pasta **modules** de seu jboss, ou wildfly
 
@@ -11,3 +11,9 @@
 </driver>
 ```
 Segue arquivo [standalone.xml](artefatos/standalone.xml) conforme configurado na apresentação
+
+## Dia 2 ##
+
+Vídeo no youtube [link](https://youtu.be/K0UwKmNFsPc)
+
+## Dia 3 ##
