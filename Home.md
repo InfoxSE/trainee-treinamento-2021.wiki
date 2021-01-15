@@ -17,3 +17,6 @@ Segue arquivo [standalone.xml](artefatos/standalone.xml) conforme configurado na
 Vídeo no youtube [link](https://youtu.be/K0UwKmNFsPc)
 
 ## Dia 3 ##
+
+Vídeo no youtube [link](https://youtu.be/p9Z5S3VP5HE)
+
