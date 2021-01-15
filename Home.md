@@ -20,3 +20,5 @@ Vídeo no youtube [link](https://youtu.be/K0UwKmNFsPc)
 
 Vídeo no youtube [link](https://youtu.be/p9Z5S3VP5HE)
 
+Material sobre Java expression language "[link]":https://docs.oracle.com/javaee/6/tutorial/doc/gjddd.html
+
