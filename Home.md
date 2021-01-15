@@ -1,3 +1,5 @@
+[Link para grupo do telegram](https://t.me/joinchat/GEJyZDHI8v3iR03C)
+
 ## Dia 1 ##
 
 Vídeo no youtube [link](https://youtu.be/JFMezaGTfKc)
