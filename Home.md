@@ -25,3 +25,7 @@ Vídeo no youtube [link](https://youtu.be/p9Z5S3VP5HE)
 Material sobre Java expression language [link](https://docs.oracle.com/javaee/6/tutorial/doc/gjddd.html)
 
 Material sobre uso do primefaces. Adicionei a versão 8.0 no projeto [link](https://www.primefaces.org/showcase/)
+
+## Dia 4 ##
+
+Vídeo no youtube [link](https://youtu.be/12cB87ueRuQ)
