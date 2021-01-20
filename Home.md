@@ -29,3 +29,4 @@ Material sobre uso do primefaces. Adicionei a versão 8.0 no projeto [link](http
 ## Dia 4 ##
 
 Vídeo no youtube [link](https://youtu.be/12cB87ueRuQ)
+Material indicando como trabalhar com forks [link](https://docs.github.com/pt/github/collaborating-with-issues-and-pull-requests/working-with-forks)
