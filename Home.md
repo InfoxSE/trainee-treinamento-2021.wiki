@@ -35,3 +35,7 @@ Material indicando como trabalhar com forks [link](https://docs.github.com/pt/gi
 ## Dia 5 ##
 
 Vídeo no youtube [link](https://youtu.be/81QnjlOltiE)
+
+## Dia 6 ##
+
+Vídeo no youtube[link](https://youtu.be/SEWbJ6tOaS0)
