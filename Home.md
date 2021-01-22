@@ -39,3 +39,7 @@ Vídeo no youtube [link](https://youtu.be/81QnjlOltiE)
 ## Dia 6 ##
 
 Vídeo no youtube[link](https://youtu.be/SEWbJ6tOaS0)
+
+## Dia 7 ##
+
+Vídeo no youtube[link](https://youtu.be/FGKWD7Hve5g)
