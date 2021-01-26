@@ -38,8 +38,12 @@ Vídeo no youtube [link](https://youtu.be/81QnjlOltiE)
 
 ## Dia 6 ##
 
-Vídeo no youtube[link](https://youtu.be/SEWbJ6tOaS0)
+Vídeo no youtube [link](https://youtu.be/SEWbJ6tOaS0)
 
 ## Dia 7 ##
 
 Vídeo no youtube Parte 1 [link](https://youtu.be/FGKWD7Hve5g) Parte 2 [link](https://youtu.be/MKL2m3RyA2A)
+
+## Dia 8 ##
+
+Vídeo no youtube [link](https://youtu.be/AKovR72GLnI)
