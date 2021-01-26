@@ -42,4 +42,4 @@ Vídeo no youtube[link](https://youtu.be/SEWbJ6tOaS0)
 
 ## Dia 7 ##
 
-Vídeo no youtube[link](https://youtu.be/MKL2m3RyA2A)
+Vídeo no youtube Parte 1 [link](https://youtu.be/FGKWD7Hve5g) Parte 2 [link](https://youtu.be/MKL2m3RyA2A)
